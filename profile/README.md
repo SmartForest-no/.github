@@ -16,6 +16,7 @@ As a general rule, the latest one should be the best. However, ForAINet and Segm
 | [Maciej Wielgosz](https://github.com/maciekwielgosz) | [Point2Tree](https://github.com/SmartForest-no/Point2tree) | Python | [Wielgosz et al. 2023](https://www.mdpi.com/2072-4292/15/15/3737)|
 |[Binbin Xiang](https://github.com/bxiang233) | [ForAINet](https://github.com/bxiang233/ForAINet) |Python | [Xiang et al. 2024](https://www.sciencedirect.com/science/article/pii/S0034425724000890) |
 |[Maciej Wielgosz](https://github.com/maciekwielgosz) | [SegmentAnyTree](https://github.com/SmartForest-no/SegmentAnyTree) |Python | [Wielgosz et al. 2024](https://www.sciencedirect.com/science/article/pii/S0034425724003936)|
+|[Binbin Xiang](https://github.com/bxiang233) | [ForestFormer3D](https://github.com/SmartForest-no/ForestFormer3D) |Python | [Xiang et al. 2025](https://arxiv.org/abs/2506.16991)|
 
 ## UAV RGB models
 | Contributors  | Repository | Language | citation |
